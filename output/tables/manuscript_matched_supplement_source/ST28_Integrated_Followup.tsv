@@ -1,0 +1,83 @@
+Gene Symbol	Chromosome	Start	Stop	Candidate Class	Evidence Class	Evidence Count	Follow-up Evidence Count	In Pathway Set	In Locus Set	cTWAS PIP	cTWAS Credible Set	cTWAS Run	AlphaGenome Top Variant	Overall Max Abs Delta	TF Binding Max Abs Delta	DNase Max Abs Delta	ATAC Max Abs Delta	CAGE Max Abs Delta	Single-cell Hub Count	Single-cell Self P Value
+CHRNA5	15.0	78565520.0	78595269.0	Core convergent	4-way core	4.0	2	True	True	0.0		sclc_ctwas_gtex_core	rs72740964	0.202305793762207	0.202305793762207	0.0426561832427979	0.0446481704711914	0.0875720977783203	1.0	0.0
+PSMA4	15.0	78540405.0	78549220.0	Multi-method	Multi-method	2.0	2	False	False	1.11309158556949e-07		sclc_ctwas_gtex_test|sclc_ctwas_gtex_core	rs58365910	0.158162117004395	0.158162117004395	0.0658996105194092	0.0221290588378906	0.0214929580688477	1.0	0.0
+CHRNA3	15.0	78593052.0	78621295.0	Core convergent	4-way core	4.0	1	True	True				rs8040868	0.181669235229492	0.181669235229492	0.0466408729553223	0.0184850692749023	0.0226899385452271		
+IREB2	15.0	78438176.0	78501456.0	Core convergent	4-way core	4.0	1	False	True	0.0		sclc_ctwas_gtex_core							1.0	0.0
+TMA16	4.0	163494289.0	163520539.0	Core convergent	4-way core	4.0	1	False	False										1.0	0.0
+FAM167A	8.0	11421464.0	11475915.0	Multi-method	Multi-method	2.0	1	False	True	0.544621741846026		sclc_ctwas_gtex_test|sclc_ctwas_gtex_core	rs7007712	0.0833024978637695	0.0833024978637695	0.033015251159668	0.0084900856018066	0.0418349504470825		
+HYKK	15.0	78507564.0	78537373.0	Multi-method	Multi-method	2.0	1	False	False	0.635193615161335	15_78223711_80568637.L1	sclc_ctwas_gtex_core	rs72738786	0.0927667617797852	0.0927667617797852	0.0267465114593506	0.0059645175933837	0.0503978729248047		
+CCHCR1	6.0	31142439.0	31158238.0	T3_MHC	MHC / eMAGMA	2.0	1	False	False										1.0	0.0
+FLOT1	6.0	30727734.0	30742685.0	T3_MHC	MHC / eMAGMA	2.0	1	False	False	0.0004054764022575		sclc_ctwas_gtex_test|sclc_ctwas_gtex_core							1.0	0.0
+HLA-C	6.0	31268749.0	31272136.0	T3_MHC	MHC / eMAGMA	2.0	1	False	False										1.0	0.0
+VARS2	6.0	30914208.0	30926459.0	T3_MHC	MHC / eMAGMA	2.0	1	False	False										2.0	0.0
+ADCY2							0	True	False											
+AIMP2							0	False	True											
+CAPZA3							0	False	True											
+CDK5							0	True	False											
+CHRNA4							0	True	False											
+CHRNA6							0	True	False											
+CHRNB2							0	True	False	7.51599725679064e-05		sclc_ctwas_gtex_test|sclc_ctwas_gtex_core								
+DDC							0	True	False											
+DRD2							0	True	False											
+DRD3							0	True	False											
+DRD4							0	True	False	2.02288751860458e-07		sclc_ctwas_gtex_test|sclc_ctwas_gtex_core								
+GNAI1							0	True	False											
+GNB1							0	True	False											
+GNG2							0	True	False											
+H2BC2P							0	False	True											
+KCNK3							0	True	False											
+KCNK9							0	True	False											
+LRFN5							0	False	True											
+MUC2							0	False	True											
+PPP1CA							0	True	False											
+PPP1R1B							0	True	False	0.0013569503458978		sclc_ctwas_gtex_test|sclc_ctwas_gtex_core								
+PRKACA							0	True	False											
+RIC1							0	False	True											
+RP11-762H8.3							0	False	True											
+RP11-847H18.3							0	False	True											
+RYR3							0	False	True											
+SERPINF1							0	False	True											
+SLC18A2							0	True	False											
+STXBP6							0	False	True											
+TH							0	True	False											
+XKR6							0	False	True											
+CHRNB4	15.0	78623297.0	78655586.0	Multi-method	Multi-method	2.0	0	False	True											
+MARCH1	4.0	163524298.0	164383989.0	Multi-method	Multi-method	2.0	0	False	False											
+C4A	6.0	31982057.0	32002680.0	T3_MHC	MHC / eMAGMA	2.0	0	False	False	0.198354684162283	|6_31603441_32714887.L1	sclc_ctwas_gtex_test|sclc_ctwas_gtex_core								
+MICB	6.0	31494277.0	31511124.0	T3_MHC	MHC / eMAGMA	2.0	0	False	True											
+PSORS1C1	6.0	31114831.0	31140092.0	T3_MHC	MHC / eMAGMA	2.0	0	False	False											
+SFTA2	6.0	30931350.0	30932175.0	T3_MHC	MHC / eMAGMA	2.0	0	False	False											
+ABCA13	7.0	48171448.0	48647497.0	T5_other	MAGMA+IG-only	1.0	0	False	False											
+ADGRV1	5.0	90558800.0	91164223.0	T5_other	MAGMA+IG-only	1.0	0	False	False											
+AKAP6	14.0	32329273.0	32833999.0	T5_other	MAGMA+IG-only	1.0	0	False	False											
+ASIC2	17.0	33013087.0	34156806.0	T5_other	MAGMA+IG-only	1.0	0	False	False											
+BTN3A2	6.0	26365159.0	26451653.0	T5_other	eMAGMA+IG-only	1.0	0	False	False	0.0019414710568778		sclc_ctwas_gtex_test|sclc_ctwas_gtex_core								
+CAMTA1	1.0	6785324.0	7769706.0	T5_other	MAGMA+IG-only	1.0	0	False	False											
+CDC42EP4	17.0	73283624.0	73312004.0	T5_other	MAGMA+IG-only	1.0	0	False	False											
+CDH13	16.0	82626794.0	83796610.0	T5_other	MAGMA+IG-only	1.0	0	False	False											
+CDKAL1	6.0	20534457.0	21232404.0	T5_other	MAGMA+IG-only	1.0	0	False	False											
+CREB5	7.0	28299321.0	28825894.0	T5_other	MAGMA+IG-only	1.0	0	False	False											
+FAM163B	9.0	133577076.0	133609920.0	T5_other	MAGMA+IG-only	1.0	0	False	False											
+FAM189A1	15.0	29120252.0	29570723.0	T5_other	MAGMA+IG-only	1.0	0	False	False											
+GLI3	7.0	41960949.0	42264112.0	T5_other	MAGMA+IG-only	1.0	0	False	False											
+GLT1D1	12.0	128853440.0	128984968.0	T5_other	MAGMA+IG-only	1.0	0	False	False											
+GNA14	9.0	77423079.0	77648316.0	T5_other	MAGMA+IG-only	1.0	0	False	False											
+JAKMIP3	10.0	132036107.0	132184809.0	T5_other	MAGMA+IG-only	1.0	0	False	False											
+KIAA1217	10.0	23694746.0	24547848.0	T5_other	MAGMA+IG-only	1.0	0	False	False											
+LRP1B	2.0	140231427.0	142132474.0	T5_other	MAGMA+IG-only	1.0	0	False	False											
+MSI2	17.0	57256570.0	57700477.0	T5_other	MAGMA+IG-only	1.0	0	False	False											
+NPAS3	14.0	32934909.0	33804176.0	T5_other	MAGMA+IG-only	1.0	0	False	False											
+NRG3	10.0	81875309.0	82987179.0	T5_other	MAGMA+IG-only	1.0	0	False	False											
+OPCML	11.0	132414981.0	133532508.0	T5_other	MAGMA+IG-only	1.0	0	False	False											
+OR5AK2	11.0	56988914.0	56989843.0	T5_other	MAGMA+IG-only	1.0	0	False	False											
+PRKG1	10.0	50991151.0	52298350.0	T5_other	MAGMA+IG-only	1.0	0	False	False											
+RAD52	12.0	911259.0	990608.0	T5_other	MAGMA+IG-only	1.0	0	False	False											
+SLC39A11	17.0	72645946.0	73092714.0	T5_other	MAGMA+IG-only	1.0	0	False	False											
+SLC8A3	14.0	70044217.0	70223612.0	T5_other	MAGMA+IG-only	1.0	0	False	False											
+TENM4	11.0	78653283.0	79440989.0	T5_other	MAGMA+IG-only	1.0	0	False	False											
+THSD4	15.0	71115628.0	71783383.0	T5_other	MAGMA+IG-only	1.0	0	False	False											
+THSD7A	7.0	11370435.0	11832198.0	T5_other	MAGMA+IG-only	1.0	0	False	False											
+TMEM132D	12.0	129071726.0	129903730.0	T5_other	MAGMA+IG-only	1.0	0	False	False											
+UMAD1	7.0	7640636.0	7879223.0	T5_other	MAGMA+IG-only	1.0	0	False	False											
+WBSCR17	7.0	71132414.0	71713601.0	T5_other	MAGMA+IG-only	1.0	0	False	False											
+ZFP57	6.0	29672392.0	29681146.0	T5_other	eMAGMA+IG-only	1.0	0	False	False											

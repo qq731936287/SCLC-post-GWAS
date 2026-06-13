@@ -1,0 +1,58 @@
+# macOS sidecar files
+.DS_Store
+._*
+
+# Local environments and caches
+.Rhistory
+.RData
+.Rproj.user/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Secrets and local credentials
+.env
+.env.*
+*.pem
+*.key
+credentials.*
+credential.*
+secrets.*
+secret.*
+tokens.*
+token.*
+
+# Large primary/intermediate data not intended for GitHub
+*.vcf.gz
+*.tsv.gz
+*.sumstats.gz
+*.bed
+*.bim
+*.fam
+*.h5ad
+*.h5
+*.loom
+*.npz
+*.RDS
+*.rds
+*.pt
+*.pth
+*.pkl
+*.pickle
+*.tar
+*.tar.gz
+*.zip
+
+# Large figure exports and local render products
+*.tif
+*.tiff
+
+# Known local large outputs
+all_variant_scores_tidy.tsv
+novel_loci_raw.tsv
+meta_SCLC_McKay_FinnGen.tsv.gz
+sclc_inference_data.tsv.gz
+sclc_insightgwas_predictions.tsv.gz
+sclc_meta_pvalues.tsv.gz
+master_data.rds

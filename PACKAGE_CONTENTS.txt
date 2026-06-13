@@ -1,0 +1,9 @@
+最终版交付包
+
+目录结构:
+- data/results: 主要GWAS和meta结果
+- data/insightgwas: InsightGWAS关键输出
+- figures: 最终图、关键图用表、Figure 3筛选明细
+- manuscript: 摘要、Methods/Results、Figure legends、实验验证建议
+- code/analysis: 主分析代码（已去注释）
+- code/figures: 最终作图与文稿代码（已去注释）

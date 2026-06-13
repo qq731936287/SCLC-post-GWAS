@@ -1,0 +1,593 @@
+
+================ sclc_ctwas_gtex_test ================
+Genes with PIP>0.5: 41  (PIP>0.8: 23; in a CS: 17)
+
+-- All PIP>0.5 genes (sorted by PIP) --
+            SYMBOL       molecular_id context     z susie_pip     cs
+            <char>             <char>  <char> <num>     <num> <char>
+ 1:          SF3B3 ENSG00000189091.12    Lung  7.57     1.000     L1
+ 2:           SVIP  ENSG00000198168.8    Lung -7.58     1.000     L1
+ 3:         HEPHL1 ENSG00000181333.11    Lung -7.37     1.000     L1
+ 4:          GNG10  ENSG00000242616.3    Lung -7.17     1.000     L1
+ 5:          MFAP2 ENSG00000117122.13    Lung -6.79     1.000     L1
+ 6:            NMI ENSG00000123609.10    Lung  5.98     1.000     L1
+ 7:         POLR2L  ENSG00000177700.5    Lung  5.84     1.000     L1
+ 8:          PTGR2 ENSG00000140043.11    Lung -5.55     1.000     L1
+ 9:            IL4 ENSG00000113520.10    Lung  5.52     1.000     L1
+10:          TICRR ENSG00000140534.13    Lung  5.23     0.999     L1
+11:        RACGAP1 ENSG00000161800.12    Lung  5.16     0.998     L1
+12:         S100A1 ENSG00000160678.11    Lung  4.66     0.978     L1
+13:        POGLUT1 ENSG00000163389.10    Lung  4.54     0.971     L1
+14:           OGDH ENSG00000105953.14    Lung  4.58     0.969     L1
+15:          BSPRY ENSG00000119411.10    Lung -4.52     0.968     L1
+16:           TIE1 ENSG00000066056.13    Lung  4.35     0.940   <NA>
+17:          TOP3A ENSG00000177302.14    Lung  4.39     0.931   <NA>
+18:         CYP2A6  ENSG00000255974.7    Lung  4.44     0.919   <NA>
+19:         BTN2A2 ENSG00000124508.16    Lung  5.03     0.901     L1
+20:           FBP2  ENSG00000130957.4    Lung  4.18     0.889   <NA>
+21:           EVI5 ENSG00000067208.14    Lung  4.17     0.882   <NA>
+22:          GRHL1 ENSG00000134317.17    Lung -4.12     0.859   <NA>
+23:           HIP1 ENSG00000127946.16    Lung  4.10     0.836   <NA>
+24:         TRIM31 ENSG00000204616.10    Lung -4.45     0.788   <NA>
+25:        B3GALT4  ENSG00000235863.3    Lung -4.09     0.788   <NA>
+26:          NAPRT ENSG00000147813.15    Lung  4.03     0.784   <NA>
+27:          SLFN5  ENSG00000166750.9    Lung  3.96     0.769   <NA>
+28:          MTMR2 ENSG00000087053.18    Lung  4.09     0.754   <NA>
+29: RP11-298J23.10 ENSG00000124593.15    Lung -3.98     0.697   <NA>
+30:          ARPC5 ENSG00000162704.15    Lung -3.96     0.690   <NA>
+31:         CAMKMT ENSG00000143919.14    Lung -3.82     0.672   <NA>
+32:          ERBB3 ENSG00000065361.14    Lung  3.99     0.657   <NA>
+33:         FRMD4B ENSG00000114541.14    Lung -3.84     0.657   <NA>
+34:           LDHC ENSG00000166796.11    Lung -7.65     0.650     L1
+35:          TDRD5 ENSG00000162782.15    Lung -3.79     0.617   <NA>
+36:         METTL6 ENSG00000206562.11    Lung  3.71     0.583   <NA>
+37:         RNF123 ENSG00000164068.15    Lung  4.21     0.557   <NA>
+38:        FAM167A ENSG00000154319.14    Lung -4.22     0.545   <NA>
+39:        TSPAN10 ENSG00000182612.10    Lung  3.66     0.529   <NA>
+40:        TSPAN11 ENSG00000110900.14    Lung -3.65     0.517   <NA>
+41:          RBM11 ENSG00000185272.13    Lung -3.62     0.511   <NA>
+            SYMBOL       molecular_id context     z susie_pip     cs
+            <char>             <char>  <char> <num>     <num> <char>
+                region_id
+                   <char>
+ 1:  16_68807460_71020125
+ 2:  11_22352596_24066971
+ 3:  11_93542991_94509094
+ 4: 9_110015744_112068802
+ 5:   1_16571235_18336405
+ 6: 2_150874948_151630268
+ 7:      11_70855_1192365
+ 8:  14_72422907_75978424
+ 9: 5_130183332_132803957
+10:  15_87826712_89932319
+11:  12_48608083_51382710
+12: 1_153208353_154797927
+13: 3_118811404_120804208
+14:   7_43119475_44724229
+15: 9_112930865_114257521
+16:   1_43292786_44503511
+17:  17_16509028_18953007
+18:  19_40478694_41625199
+19:   6_25684359_26791023
+20:   9_93909416_96159758
+21:   1_91420760_93070902
+22:    2_8282017_10158342
+23:   7_73920272_76829247
+24:   6_29770194_30830391
+25:   6_33268720_35487979
+26: 8_143155464_145078481
+27:  17_34585779_36141651
+28:  11_94509094_95992877
+29:   6_40377376_42070983
+30: 1_182786221_184626379
+31:   2_44086664_46255495
+32:  12_55272053_57155077
+33:   3_69227611_70399877
+34:  11_17556855_19547988
+35: 1_178985335_181174985
+36:   3_14775393_16240935
+37:   3_49279539_51797999
+38:   8_11421489_13634266
+39:  17_80863788_82076532
+40:  12_30359473_32012658
+41:   21_8522410_14578661
+                region_id
+                   <char>
+
+-- Credible sets containing PIP>0.5 genes (17 sets) --
+
+### 16_68807460_71020125 | L1   sum_PIP=1.000   n=1
+   SYMBOL       type context     z susie_pip
+   <char>     <char>  <char> <num>     <num>
+1:  SF3B3 expression    Lung  7.57         1
+
+### 11_22352596_24066971 | L1   sum_PIP=1.000   n=1
+   SYMBOL       type context     z susie_pip
+   <char>     <char>  <char> <num>     <num>
+1:   SVIP expression    Lung -7.58         1
+
+### 11_93542991_94509094 | L1   sum_PIP=1.000   n=1
+   SYMBOL       type context     z susie_pip
+   <char>     <char>  <char> <num>     <num>
+1: HEPHL1 expression    Lung -7.37         1
+
+### 9_110015744_112068802 | L1   sum_PIP=1.000   n=1
+   SYMBOL       type context     z susie_pip
+   <char>     <char>  <char> <num>     <num>
+1:  GNG10 expression    Lung -7.17         1
+
+### 1_16571235_18336405 | L1   sum_PIP=1.000   n=1
+   SYMBOL       type context     z susie_pip
+   <char>     <char>  <char> <num>     <num>
+1:  MFAP2 expression    Lung -6.79         1
+
+### 2_150874948_151630268 | L1   sum_PIP=1.000   n=1
+   SYMBOL       type context     z susie_pip
+   <char>     <char>  <char> <num>     <num>
+1:    NMI expression    Lung  5.98         1
+
+### 11_70855_1192365 | L1   sum_PIP=1.000   n=1
+   SYMBOL       type context     z susie_pip
+   <char>     <char>  <char> <num>     <num>
+1: POLR2L expression    Lung  5.84         1
+
+### 14_72422907_75978424 | L1   sum_PIP=1.000   n=1
+   SYMBOL       type context     z susie_pip
+   <char>     <char>  <char> <num>     <num>
+1:  PTGR2 expression    Lung -5.55         1
+
+### 5_130183332_132803957 | L1   sum_PIP=1.000   n=1
+   SYMBOL       type context     z susie_pip
+   <char>     <char>  <char> <num>     <num>
+1:    IL4 expression    Lung  5.52         1
+
+### 15_87826712_89932319 | L1   sum_PIP=0.999   n=1
+   SYMBOL       type context     z susie_pip
+   <char>     <char>  <char> <num>     <num>
+1:  TICRR expression    Lung  5.23     0.999
+
+### 12_48608083_51382710 | L1   sum_PIP=0.998   n=1
+    SYMBOL       type context     z susie_pip
+    <char>     <char>  <char> <num>     <num>
+1: RACGAP1 expression    Lung  5.16     0.998
+
+### 1_153208353_154797927 | L1   sum_PIP=0.978   n=1
+   SYMBOL       type context     z susie_pip
+   <char>     <char>  <char> <num>     <num>
+1: S100A1 expression    Lung  4.66     0.978
+
+### 3_118811404_120804208 | L1   sum_PIP=0.971   n=1
+    SYMBOL       type context     z susie_pip
+    <char>     <char>  <char> <num>     <num>
+1: POGLUT1 expression    Lung  4.54     0.971
+
+### 7_43119475_44724229 | L1   sum_PIP=0.969   n=1
+   SYMBOL       type context     z susie_pip
+   <char>     <char>  <char> <num>     <num>
+1:   OGDH expression    Lung  4.58     0.969
+
+### 9_112930865_114257521 | L1   sum_PIP=0.968   n=1
+   SYMBOL       type context     z susie_pip
+   <char>     <char>  <char> <num>     <num>
+1:  BSPRY expression    Lung -4.52     0.968
+
+### 6_25684359_26791023 | L1   sum_PIP=0.968   n=2
+   SYMBOL       type context     z susie_pip
+   <char>     <char>  <char> <num>     <num>
+1: BTN2A2 expression    Lung  5.03     0.901
+2: BTN2A1 expression    Lung -4.44     0.067
+
+### 11_17556855_19547988 | L1   sum_PIP=1.000   n=2
+   SYMBOL       type context     z susie_pip
+   <char>     <char>  <char> <num>     <num>
+1:   LDHC expression    Lung -7.65      0.65
+2:   LDHA expression    Lung -7.56      0.35
+
+-- PIP>0.5 genes NOT assigned to a CS (24 genes) --
+            SYMBOL       molecular_id context     z susie_pip
+            <char>             <char>  <char> <num>     <num>
+ 1:           TIE1 ENSG00000066056.13    Lung  4.35     0.940
+ 2:          TOP3A ENSG00000177302.14    Lung  4.39     0.931
+ 3:         CYP2A6  ENSG00000255974.7    Lung  4.44     0.919
+ 4:           FBP2  ENSG00000130957.4    Lung  4.18     0.889
+ 5:           EVI5 ENSG00000067208.14    Lung  4.17     0.882
+ 6:          GRHL1 ENSG00000134317.17    Lung -4.12     0.859
+ 7:           HIP1 ENSG00000127946.16    Lung  4.10     0.836
+ 8:         TRIM31 ENSG00000204616.10    Lung -4.45     0.788
+ 9:        B3GALT4  ENSG00000235863.3    Lung -4.09     0.788
+10:          NAPRT ENSG00000147813.15    Lung  4.03     0.784
+11:          SLFN5  ENSG00000166750.9    Lung  3.96     0.769
+12:          MTMR2 ENSG00000087053.18    Lung  4.09     0.754
+13: RP11-298J23.10 ENSG00000124593.15    Lung -3.98     0.697
+14:          ARPC5 ENSG00000162704.15    Lung -3.96     0.690
+15:         CAMKMT ENSG00000143919.14    Lung -3.82     0.672
+16:          ERBB3 ENSG00000065361.14    Lung  3.99     0.657
+17:         FRMD4B ENSG00000114541.14    Lung -3.84     0.657
+18:          TDRD5 ENSG00000162782.15    Lung -3.79     0.617
+19:         METTL6 ENSG00000206562.11    Lung  3.71     0.583
+20:         RNF123 ENSG00000164068.15    Lung  4.21     0.557
+            SYMBOL       molecular_id context     z susie_pip
+            <char>             <char>  <char> <num>     <num>
+                region_id
+                   <char>
+ 1:   1_43292786_44503511
+ 2:  17_16509028_18953007
+ 3:  19_40478694_41625199
+ 4:   9_93909416_96159758
+ 5:   1_91420760_93070902
+ 6:    2_8282017_10158342
+ 7:   7_73920272_76829247
+ 8:   6_29770194_30830391
+ 9:   6_33268720_35487979
+10: 8_143155464_145078481
+11:  17_34585779_36141651
+12:  11_94509094_95992877
+13:   6_40377376_42070983
+14: 1_182786221_184626379
+15:   2_44086664_46255495
+16:  12_55272053_57155077
+17:   3_69227611_70399877
+18: 1_178985335_181174985
+19:   3_14775393_16240935
+20:   3_49279539_51797999
+                region_id
+                   <char>
+
+================ sclc_ctwas_gtex_core ================
+Genes with PIP>0.5: 56  (PIP>0.8: 37; in a CS: 31)
+
+-- All PIP>0.5 genes (sorted by PIP) --
+            SYMBOL       molecular_id     context      z susie_pip     cs
+            <char>             <char>      <char>  <num>     <num> <char>
+ 1:          CD151 ENSG00000177697.17 Whole_Blood -11.06     1.000     L1
+ 2:         PPP1CB  ENSG00000213639.9 Whole_Blood   9.47     1.000     L1
+ 3:           CDK7 ENSG00000134058.11 Whole_Blood   8.97     1.000     L1
+ 4:          WDR66  ENSG00000158023.9 Whole_Blood  -7.88     1.000     L1
+ 5:           SVIP  ENSG00000198168.8        Lung  -7.58     1.000     L1
+ 6:          SF3B3 ENSG00000189091.12        Lung   7.57     1.000     L1
+ 7:         HEPHL1 ENSG00000181333.11        Lung  -7.37     1.000     L1
+ 8:          GNG10  ENSG00000242616.3        Lung  -7.17     1.000     L1
+ 9:          MFAP2 ENSG00000117122.13        Lung  -6.79     1.000     L1
+10:         MTHFD2 ENSG00000065911.11 Whole_Blood   6.14     1.000     L1
+11:           CRAT ENSG00000095321.16 Whole_Blood  -5.84     1.000     L1
+12:           ERFE ENSG00000178752.15 Whole_Blood   5.88     1.000     L1
+13:         ALG10B  ENSG00000175548.8 Whole_Blood   5.57     1.000     L1
+14:            IL4 ENSG00000113520.10        Lung   5.52     1.000     L1
+15:          PTGR2 ENSG00000140043.11        Lung  -5.55     1.000     L1
+16:           SUFU ENSG00000107882.11 Whole_Blood  -5.41     0.999     L1
+17:         KCTD15 ENSG00000153885.14 Whole_Blood  -5.43     0.999     L1
+18:           GPX1  ENSG00000233276.3 Whole_Blood   5.80     0.999     L1
+19:          TICRR ENSG00000140534.13        Lung   5.23     0.998     L1
+20:        RACGAP1 ENSG00000161800.12        Lung   5.16     0.997     L1
+21:           OGDH ENSG00000105953.14 Whole_Blood   5.75     0.996     L1
+22:          PTPRA ENSG00000132670.20 Whole_Blood   4.68     0.973     L1
+23:         S100A1 ENSG00000160678.11        Lung   4.66     0.971     L1
+24:         CCDC17 ENSG00000159588.14 Whole_Blood   4.76     0.965     L1
+25:           CALU ENSG00000128595.16 Whole_Blood   4.58     0.963     L1
+26:          BSPRY ENSG00000119411.10        Lung  -4.52     0.957     L1
+27:        POGLUT1 ENSG00000163389.10        Lung   4.54     0.949   <NA>
+28:           TIE1 ENSG00000066056.13        Lung   4.35     0.919   <NA>
+29:         SYCE1L  ENSG00000205078.5 Whole_Blood  -4.33     0.911   <NA>
+30:          TOP3A ENSG00000177302.14        Lung   4.39     0.907   <NA>
+31:         ADHFE1 ENSG00000147576.15 Whole_Blood   4.48     0.904   <NA>
+32:         BTN2A2 ENSG00000124508.16        Lung   5.03     0.901     L1
+33:         CYP2A6  ENSG00000255974.7        Lung   4.44     0.858   <NA>
+34:           FBP2  ENSG00000130957.4        Lung   4.18     0.850   <NA>
+35:           EVI5 ENSG00000067208.14        Lung   4.17     0.822   <NA>
+36:            NMI ENSG00000123609.10        Lung   5.98     0.815     L1
+37:          GRHL1 ENSG00000134317.17        Lung  -4.12     0.813   <NA>
+38:          HADHA ENSG00000084754.10 Whole_Blood  -4.03     0.755   <NA>
+39:        B3GALT4  ENSG00000235863.3        Lung  -4.09     0.729   <NA>
+40:           HIP1 ENSG00000127946.16        Lung   4.10     0.722   <NA>
+41:          NAPRT ENSG00000147813.15        Lung   4.03     0.717   <NA>
+42:          MTMR2 ENSG00000087053.18        Lung   4.09     0.700   <NA>
+43:           AQP9  ENSG00000103569.9 Whole_Blood  -4.06     0.684   <NA>
+44:          VSTM1  ENSG00000189068.9 Whole_Blood  -4.24     0.660   <NA>
+45:           LDHC ENSG00000166796.11        Lung  -7.65     0.653     L1
+46:           HYKK ENSG00000188266.13 Whole_Blood  -9.80     0.635     L1
+47: RP11-298J23.10 ENSG00000124593.15        Lung  -3.98     0.634   <NA>
+48:         TRIM31 ENSG00000204616.10        Lung  -4.45     0.632   <NA>
+49:           CMBL  ENSG00000164237.8 Whole_Blood   3.92     0.616   <NA>
+50:        SMARCE1 ENSG00000073584.18 Whole_Blood   4.06     0.598   <NA>
+51:         CAMKMT ENSG00000143919.14        Lung  -3.82     0.587   <NA>
+52:          BCAS2  ENSG00000116752.5 Whole_Blood  -3.79     0.582   <NA>
+53:         FRMD4B ENSG00000114541.14        Lung  -3.84     0.578   <NA>
+54:           PNPO  ENSG00000108439.9 Whole_Blood  -3.90     0.558   <NA>
+55:          COPRS ENSG00000172301.10 Whole_Blood   3.78     0.550   <NA>
+56:          TDRD5 ENSG00000162782.15        Lung  -3.79     0.519     L1
+            SYMBOL       molecular_id     context      z susie_pip     cs
+            <char>             <char>      <char>  <num>     <num> <char>
+                 region_id
+                    <char>
+ 1:       11_70855_1192365
+ 2:    2_28375910_28994693
+ 3:    5_68555033_71944629
+ 4: 12_121569746_124493434
+ 5:   11_22352596_24066971
+ 6:   16_68807460_71020125
+ 7:   11_93542991_94509094
+ 8:  9_110015744_112068802
+ 9:    1_16571235_18336405
+10:    2_72947719_75402960
+11:  9_127293231_129403191
+12:  2_237852338_239030947
+13:   12_37462915_38833367
+14:  5_130183332_132803957
+15:   14_72422907_75978424
+16: 10_101189482_102620653
+17:   19_33772047_35978393
+18:    3_49279539_51797999
+19:   15_87826712_89932319
+20:   12_48608083_51382710
+21:    7_43119475_44724229
+22:     20_2488855_3847766
+23:  1_153208353_154797927
+24:    1_44503511_46433829
+25:  7_127229167_129138332
+26:  9_112930865_114257521
+27:  3_118811404_120804208
+28:    1_43292786_44503511
+29:   16_75944056_77489781
+30:   17_16509028_18953007
+31:    8_65576855_68950822
+32:    6_25684359_26791023
+33:   19_40478694_41625199
+34:    9_93909416_96159758
+35:    1_91420760_93070902
+36:  2_150874948_151630268
+37:     2_8282017_10158342
+38:    2_24464049_26672117
+39:    6_33268720_35487979
+40:    7_73920272_76829247
+41:  8_143155464_145078481
+42:   11_94509094_95992877
+43:   15_56609575_58149167
+44:   19_52482037_54099074
+45:   11_17556855_19547988
+46:   15_78223711_80568637
+47:    6_40377376_42070983
+48:    6_29770194_30830391
+49:     5_9718720_11173159
+50:   17_38653091_40721152
+51:    2_44086664_46255495
+52:  1_114331223_115337972
+53:    3_69227611_70399877
+54:   17_47798656_49440038
+55:   17_31459473_33211407
+56:  1_178985335_181174985
+                 region_id
+                    <char>
+
+-- Credible sets containing PIP>0.5 genes (31 sets) --
+
+### 11_70855_1192365 | L1   sum_PIP=1.000   n=1
+   SYMBOL       type     context      z susie_pip
+   <char>     <char>      <char>  <num>     <num>
+1:  CD151 expression Whole_Blood -11.06         1
+
+### 2_28375910_28994693 | L1   sum_PIP=1.000   n=1
+   SYMBOL       type     context     z susie_pip
+   <char>     <char>      <char> <num>     <num>
+1: PPP1CB expression Whole_Blood  9.47         1
+
+### 5_68555033_71944629 | L1   sum_PIP=1.000   n=1
+   SYMBOL       type     context     z susie_pip
+   <char>     <char>      <char> <num>     <num>
+1:   CDK7 expression Whole_Blood  8.97         1
+
+### 12_121569746_124493434 | L1   sum_PIP=1.000   n=1
+   SYMBOL       type     context     z susie_pip
+   <char>     <char>      <char> <num>     <num>
+1:  WDR66 expression Whole_Blood -7.88         1
+
+### 11_22352596_24066971 | L1   sum_PIP=1.000   n=1
+   SYMBOL       type context     z susie_pip
+   <char>     <char>  <char> <num>     <num>
+1:   SVIP expression    Lung -7.58         1
+
+### 16_68807460_71020125 | L1   sum_PIP=1.000   n=1
+   SYMBOL       type context     z susie_pip
+   <char>     <char>  <char> <num>     <num>
+1:  SF3B3 expression    Lung  7.57         1
+
+### 11_93542991_94509094 | L1   sum_PIP=1.000   n=1
+   SYMBOL       type context     z susie_pip
+   <char>     <char>  <char> <num>     <num>
+1: HEPHL1 expression    Lung -7.37         1
+
+### 9_110015744_112068802 | L1   sum_PIP=1.000   n=1
+   SYMBOL       type context     z susie_pip
+   <char>     <char>  <char> <num>     <num>
+1:  GNG10 expression    Lung -7.17         1
+
+### 1_16571235_18336405 | L1   sum_PIP=1.000   n=1
+   SYMBOL       type context     z susie_pip
+   <char>     <char>  <char> <num>     <num>
+1:  MFAP2 expression    Lung -6.79         1
+
+### 2_72947719_75402960 | L1   sum_PIP=1.000   n=1
+   SYMBOL       type     context     z susie_pip
+   <char>     <char>      <char> <num>     <num>
+1: MTHFD2 expression Whole_Blood  6.14         1
+
+### 9_127293231_129403191 | L1   sum_PIP=1.000   n=1
+   SYMBOL       type     context     z susie_pip
+   <char>     <char>      <char> <num>     <num>
+1:   CRAT expression Whole_Blood -5.84         1
+
+### 2_237852338_239030947 | L1   sum_PIP=1.000   n=1
+   SYMBOL       type     context     z susie_pip
+   <char>     <char>      <char> <num>     <num>
+1:   ERFE expression Whole_Blood  5.88         1
+
+### 12_37462915_38833367 | L1   sum_PIP=1.000   n=1
+   SYMBOL       type     context     z susie_pip
+   <char>     <char>      <char> <num>     <num>
+1: ALG10B expression Whole_Blood  5.57         1
+
+### 5_130183332_132803957 | L1   sum_PIP=1.000   n=1
+   SYMBOL       type context     z susie_pip
+   <char>     <char>  <char> <num>     <num>
+1:    IL4 expression    Lung  5.52         1
+
+### 14_72422907_75978424 | L1   sum_PIP=1.000   n=1
+   SYMBOL       type context     z susie_pip
+   <char>     <char>  <char> <num>     <num>
+1:  PTGR2 expression    Lung -5.55         1
+
+### 10_101189482_102620653 | L1   sum_PIP=0.999   n=1
+   SYMBOL       type     context     z susie_pip
+   <char>     <char>      <char> <num>     <num>
+1:   SUFU expression Whole_Blood -5.41     0.999
+
+### 19_33772047_35978393 | L1   sum_PIP=0.999   n=1
+   SYMBOL       type     context     z susie_pip
+   <char>     <char>      <char> <num>     <num>
+1: KCTD15 expression Whole_Blood -5.43     0.999
+
+### 3_49279539_51797999 | L1   sum_PIP=0.999   n=1
+   SYMBOL       type     context     z susie_pip
+   <char>     <char>      <char> <num>     <num>
+1:   GPX1 expression Whole_Blood   5.8     0.999
+
+### 15_87826712_89932319 | L1   sum_PIP=0.998   n=1
+   SYMBOL       type context     z susie_pip
+   <char>     <char>  <char> <num>     <num>
+1:  TICRR expression    Lung  5.23     0.998
+
+### 12_48608083_51382710 | L1   sum_PIP=0.997   n=1
+    SYMBOL       type context     z susie_pip
+    <char>     <char>  <char> <num>     <num>
+1: RACGAP1 expression    Lung  5.16     0.997
+
+### 7_43119475_44724229 | L1   sum_PIP=0.996   n=1
+   SYMBOL       type     context     z susie_pip
+   <char>     <char>      <char> <num>     <num>
+1:   OGDH expression Whole_Blood  5.75     0.996
+
+### 20_2488855_3847766 | L1   sum_PIP=0.973   n=1
+   SYMBOL       type     context     z susie_pip
+   <char>     <char>      <char> <num>     <num>
+1:  PTPRA expression Whole_Blood  4.68     0.973
+
+### 1_153208353_154797927 | L1   sum_PIP=0.971   n=1
+   SYMBOL       type context     z susie_pip
+   <char>     <char>  <char> <num>     <num>
+1: S100A1 expression    Lung  4.66     0.971
+
+### 1_44503511_46433829 | L1   sum_PIP=0.965   n=1
+   SYMBOL       type     context     z susie_pip
+   <char>     <char>      <char> <num>     <num>
+1: CCDC17 expression Whole_Blood  4.76     0.965
+
+### 7_127229167_129138332 | L1   sum_PIP=0.963   n=1
+   SYMBOL       type     context     z susie_pip
+   <char>     <char>      <char> <num>     <num>
+1:   CALU expression Whole_Blood  4.58     0.963
+
+### 9_112930865_114257521 | L1   sum_PIP=0.957   n=1
+   SYMBOL       type context     z susie_pip
+   <char>     <char>  <char> <num>     <num>
+1:  BSPRY expression    Lung -4.52     0.957
+
+### 6_25684359_26791023 | L1   sum_PIP=0.965   n=2
+   SYMBOL       type context     z susie_pip
+   <char>     <char>  <char> <num>     <num>
+1: BTN2A2 expression    Lung  5.03     0.901
+2: BTN2A1 expression    Lung -4.44     0.064
+
+### 2_150874948_151630268 | L1   sum_PIP=0.999   n=2
+    SYMBOL       type     context     z susie_pip
+    <char>     <char>      <char> <num>     <num>
+1:     NMI expression        Lung  5.98     0.815
+2: TNFAIP6 expression Whole_Blood -5.71     0.184
+
+### 11_17556855_19547988 | L1   sum_PIP=1.000   n=2
+   SYMBOL       type context     z susie_pip
+   <char>     <char>  <char> <num>     <num>
+1:   LDHC expression    Lung -7.65     0.653
+2:   LDHA expression    Lung -7.56     0.347
+
+### 15_78223711_80568637 | L1   sum_PIP=0.950   n=15
+        SYMBOL       type     context     z susie_pip
+        <char>     <char>      <char> <num>     <num>
+ 1:       HYKK expression Whole_Blood -9.80     0.635
+ 2: rs55853698        SNP         SNP 10.48     0.086
+ 3:  rs2036527        SNP         SNP 10.41     0.045
+ 4: rs72740955        SNP         SNP 10.40     0.042
+ 5: rs16969968        SNP         SNP 10.32     0.019
+ 6: rs58365910        SNP         SNP 10.30     0.017
+ 7: rs72740964        SNP         SNP 10.28     0.014
+ 8:  rs8192482        SNP         SNP 10.27     0.013
+ 9: rs11633958        SNP         SNP 10.27     0.013
+10:  rs4887067        SNP         SNP 10.27     0.013
+11:  rs7172118        SNP         SNP 10.27     0.013
+12: rs17486195        SNP         SNP 10.25     0.010
+13:  rs8040868        SNP         SNP 10.25     0.010
+14: rs12914385        SNP         SNP 10.24     0.010
+15: rs72738786        SNP         SNP 10.24     0.010
+
+### 1_178985335_181174985 | L1   sum_PIP=0.599   n=128
+          SYMBOL       type     context     z susie_pip
+          <char>     <char>      <char> <num>     <num>
+  1:       TDRD5 expression        Lung -3.79     0.519
+  2:       SOAT1 expression Whole_Blood -2.74     0.021
+  3:       QSOX1 expression Whole_Blood -2.00     0.004
+  4:      AXDND1 expression        Lung -1.88     0.003
+  5:      CEP350 expression Whole_Blood -1.41     0.002
+ ---                                                   
+124:   rs9661468        SNP         SNP -3.04     0.000
+125:  rs80119480        SNP         SNP -3.04     0.000
+126:    rs570174        SNP         SNP  3.03     0.000
+127: rs143704208        SNP         SNP  3.03     0.000
+128:   rs6656919        SNP         SNP -3.02     0.000
+
+-- PIP>0.5 genes NOT assigned to a CS (25 genes) --
+            SYMBOL       molecular_id     context     z susie_pip
+            <char>             <char>      <char> <num>     <num>
+ 1:        POGLUT1 ENSG00000163389.10        Lung  4.54     0.949
+ 2:           TIE1 ENSG00000066056.13        Lung  4.35     0.919
+ 3:         SYCE1L  ENSG00000205078.5 Whole_Blood -4.33     0.911
+ 4:          TOP3A ENSG00000177302.14        Lung  4.39     0.907
+ 5:         ADHFE1 ENSG00000147576.15 Whole_Blood  4.48     0.904
+ 6:         CYP2A6  ENSG00000255974.7        Lung  4.44     0.858
+ 7:           FBP2  ENSG00000130957.4        Lung  4.18     0.850
+ 8:           EVI5 ENSG00000067208.14        Lung  4.17     0.822
+ 9:          GRHL1 ENSG00000134317.17        Lung -4.12     0.813
+10:          HADHA ENSG00000084754.10 Whole_Blood -4.03     0.755
+11:        B3GALT4  ENSG00000235863.3        Lung -4.09     0.729
+12:           HIP1 ENSG00000127946.16        Lung  4.10     0.722
+13:          NAPRT ENSG00000147813.15        Lung  4.03     0.717
+14:          MTMR2 ENSG00000087053.18        Lung  4.09     0.700
+15:           AQP9  ENSG00000103569.9 Whole_Blood -4.06     0.684
+16:          VSTM1  ENSG00000189068.9 Whole_Blood -4.24     0.660
+17: RP11-298J23.10 ENSG00000124593.15        Lung -3.98     0.634
+18:         TRIM31 ENSG00000204616.10        Lung -4.45     0.632
+19:           CMBL  ENSG00000164237.8 Whole_Blood  3.92     0.616
+20:        SMARCE1 ENSG00000073584.18 Whole_Blood  4.06     0.598
+            SYMBOL       molecular_id     context     z susie_pip
+            <char>             <char>      <char> <num>     <num>
+                region_id
+                   <char>
+ 1: 3_118811404_120804208
+ 2:   1_43292786_44503511
+ 3:  16_75944056_77489781
+ 4:  17_16509028_18953007
+ 5:   8_65576855_68950822
+ 6:  19_40478694_41625199
+ 7:   9_93909416_96159758
+ 8:   1_91420760_93070902
+ 9:    2_8282017_10158342
+10:   2_24464049_26672117
+11:   6_33268720_35487979
+12:   7_73920272_76829247
+13: 8_143155464_145078481
+14:  11_94509094_95992877
+15:  15_56609575_58149167
+16:  19_52482037_54099074
+17:   6_40377376_42070983
+18:   6_29770194_30830391
+19:    5_9718720_11173159
+20:  17_38653091_40721152
+                region_id
+                   <char>

@@ -1,0 +1,51 @@
+SCLC GWAS Meta-Analysis QC Report
+Generated: 2026-03-21 22:44:50 
+=================================================
+
+Datasets:
+  McKay 2017 (ebi-a-GCST004746): 2,664 cases / 21,444 controls
+  FinnGen R12 C3_SCLC: 909 cases / 378,749 controls
+  TRICL (ieu-a-988): EXCLUDED (sample overlap with McKay)
+
+Overlap Diagnostic:
+  Pearson r(Z_TRICL, Z_McKay) = 0.9334
+  Shared variants tested: 6,558,600
+
+QC Summary:
+  McKay after QC + liftover: 7,471,543 variants
+  FinnGen after QC: 8,573,671 variants
+  Shared (2-study meta): 6,563,535 variants
+  Total meta variants: 9,266,091
+
+Meta-Analysis Statistics:
+  Lambda_GC: 1.1513
+  Genome-wide significant (P < 5e-8): 272
+  Suggestive (P < 1e-5): 927
+
+Genome-wide Significant Loci:
+       CHR      POS       RSID    REF    ALT  BETA_meta    SE_meta       P_meta
+     <int>    <int>     <char> <char> <char>      <num>      <num>        <num>
+  1:    15 78565597 rs55853698      T      G  0.2702178 0.02578529 1.072735e-25
+  2:    15 78565644 rs55781567      C      G  0.2688843 0.02578790 1.871626e-25
+  3:    15 78559273  rs2036527      G      A  0.2683917 0.02578506 2.260422e-25
+  4:    15 78557437 rs72740955      C      T  0.2681936 0.02578768 2.477528e-25
+  5:    15 78590583 rs16969968      G      A  0.2652312 0.02571084 5.970106e-25
+ ---                                                                           
+268:    15 78419461  rs2869030      G      T  0.1720379 0.03083199 2.407241e-08
+269:    15 58249220 rs12591983      C      T  0.2389853 0.04288061 2.499972e-08
+270:    15 78660355 rs11072774      C      T -0.1880771 0.03378340 2.589447e-08
+271:    16 26969325  rs9926896      T      C  0.9915710 0.17905300 3.061752e-08
+272:    15 78459620 rs12442456      G      T -0.2004607 0.03664896 4.506680e-08
+             nearest_gene N_studies
+                   <char>     <int>
+  1:               CHRNA5         2
+  2:               CHRNA5         2
+  3:               CHRNA5         2
+  4:                PSMA4         2
+  5: CHRNA5,RP11-650L12.2         2
+ ---                               
+268:                IREB2         2
+269:              ALDH1A2         2
+270:               CHRNB4         2
+271:             C16orf82         1
+272:                IREB2         2

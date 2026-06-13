@@ -1,0 +1,15 @@
+Section	Metric	Value	Notes
+Sample size	McKay 2017 cases	2664	ebi-a-GCST004746; controls reported separately
+Sample size	McKay 2017 controls	21444	ebi-a-GCST004746
+Sample size	FinnGen R12 C3_SCLC cases	909	FinnGen R12 C3_SCLC; controls reported separately
+Sample size	FinnGen R12 C3_SCLC controls	378749	FinnGen R12 C3_SCLC
+Sample overlap	TRICL status	Excluded because of sample overlap with McKay	Excluded from the meta-analysis input set
+Sample overlap	Pearson r(Z_TRICL, Z_McKay)	0.9334	High overlap diagnostic correlation
+Sample overlap	TRICL-McKay shared variants tested	6558600	Overlap diagnostic only
+Variant QC	McKay variants after QC and liftover	7471543	Post-QC variant count
+Variant QC	FinnGen variants after QC	8573671	Post-QC variant count
+Variant QC	Shared variants in 2-study meta	6563535	Variants shared by McKay and FinnGen
+Variant QC	Total meta variants	9266091	Union of fixed-effects meta-analysis variants
+Meta-analysis	Lambda_GC	1.1513	Genomic-control inflation factor
+Meta-analysis	Genome-wide significant variants	272	P < 5 x 10^-8
+Meta-analysis	Suggestive variants	927	P < 1 x 10^-5

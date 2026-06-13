@@ -1,0 +1,20 @@
+{
+  "Logistic Regression": {
+    "auc": 0.9655361050328228
+  },
+  "Ridge Classifier": {
+    "auc": 0.9447184656407314
+  },
+  "XGBoost": {
+    "auc": 0.9941827791130083
+  },
+  "MLP": {
+    "auc": 0.9869934593631547
+  },
+  "InsightGWAS (transfer)": {
+    "auc": 0.9964904205741902
+  },
+  "Transformer (no transfer)": {
+    "auc": 0.9913094758644497
+  }
+}

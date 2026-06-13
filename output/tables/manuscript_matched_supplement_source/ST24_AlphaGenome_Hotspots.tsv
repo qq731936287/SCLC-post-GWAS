@@ -1,0 +1,17 @@
+Variant ID	Variant Coordinate	Chromosome	Position	Reference Allele	Alternate Allele	Max Abs Quantile	Max Abs Raw Score	Records q>=0.95	Records q>=0.99	Assay Families q>=0.99	Dominant Assay Family	Dominant Scorer	Scored Records
+rs3806233	chr1:153628302:G>A	chr1	153628302	G	A	0.99999	25.724737	14843	4023	9	RNA_SEQ	GeneMaskActiveScorer(requested_output=RNA_SEQ)	46549
+rs3806516	chr2:26244798:G>A	chr2	26244798	G	A	0.99999	6864.0	6573	3971	10	CHIP_TF	CenterMaskScorer(requested_output=CHIP_TF, width=501, aggregation_type=ACTIVE_SUM)	22942
+rs75416321	chr3:119469366:G>T	chr3	119469366	G	T	0.999983	19232.0	9356	4619	10	CHIP_HISTONE	CenterMaskScorer(requested_output=CHIP_HISTONE, width=2001, aggregation_type=ACTIVE_SUM)	26052
+rs13180748	chr5:10286630:C>T	chr5	10286630	C	T	0.99988717	0.07291925	6265	2863	10	RNA_SEQ	GeneMaskLFCScorer(requested_output=RNA_SEQ)	32813
+rs28360509	chr6:41780525:C>T	chr6	41780525	C	T	0.99999	7.4252577	15770	7643	10	RNA_SEQ	GeneMaskActiveScorer(requested_output=RNA_SEQ)	39469
+rs1186222	chr7:75618011:C>T	chr7	75618011	C	T	0.99999	100080.0	11590	2843	10	CHIP_HISTONE	CenterMaskScorer(requested_output=CHIP_HISTONE, width=2001, aggregation_type=ACTIVE_SUM)	41833
+rs61544471	chr8:143578375:A>G	chr8	143578375	A	G	0.99998	0.73469067	16984	9036	10	CHIP_HISTONE	CenterMaskScorer(requested_output=CHIP_HISTONE, width=2001, aggregation_type=DIFF_LOG2_SUM)	48527
+rs35600708	chr9:94593961:C>T	chr9	94593961	C	T	0.99999	7.189538	3229	1557	8	RNA_SEQ	GeneMaskActiveScorer(requested_output=RNA_SEQ)	19434
+rs3818470	chr10:102503918:T>C	chr10	102503918	T	C	0.9999041	15944.0	4815	2359	7	CHIP_TF	CenterMaskScorer(requested_output=CHIP_TF, width=501, aggregation_type=ACTIVE_SUM)	22602
+rs138436783	chr11:94129519:A>G	chr11	94129519	A	G	0.9999765	50208.0	8313	5164	10	CHIP_HISTONE	CenterMaskScorer(requested_output=CHIP_HISTONE, width=2001, aggregation_type=ACTIVE_SUM)	15756
+rs74618076	chr12:38317017:C>T	chr12	38317017	C	T	0.99999	1863.0	5191	2836	9	CHIP_TF	CenterMaskScorer(requested_output=CHIP_TF, width=501, aggregation_type=ACTIVE_SUM)	20083
+rs8020267	chr14:73852011:A>G	chr14	73852011	A	G	0.99999	4660.0	11383	9065	10	CHIP_TF	CenterMaskScorer(requested_output=CHIP_TF, width=501, aggregation_type=ACTIVE_SUM)	35722
+rs56144360	chr15:89575536:G>A	chr15	89575536	G	A	0.99999	18.513187	4980	2204	8	RNA_SEQ	GeneMaskActiveScorer(requested_output=RNA_SEQ)	32581
+rs8398	chr16:77199441:C>T	chr16	77199441	C	T	0.9999255	0.074417114	2998	512	5	RNA_SEQ	GeneMaskLFCScorer(requested_output=RNA_SEQ)	16096
+rs1563634	chr17:18315490:T>C	chr17	18315490	T	C	0.99999	6432.0	5593	3092	9	CHIP_TF	CenterMaskScorer(requested_output=CHIP_TF, width=501, aggregation_type=ACTIVE_SUM)	42742
+rs10415777	chr19:54047861:G>T	chr19	54047861	G	T	0.99999	9.013447	11689	5262	10	RNA_SEQ	GeneMaskActiveScorer(requested_output=RNA_SEQ)	49802
